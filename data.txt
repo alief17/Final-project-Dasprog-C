@@ -1,0 +1,167 @@
+Semen|Semen Gresik 40 kg|Semen serbaguna|52000
+Semen|Semen Gresik 50 kg|Semen serbaguna|64000
+Semen|Semen Gresik Putih 5 kg|Semen putih untuk nat|22000
+Semen|Semen Gresik Instan 25 kg|Perekat bata ringan|78000
+Semen|Semen Gresik Acian 20 kg|Acian dinding halus|56000
+Semen|Semen Tiga Roda 40 kg|Semen serbaguna|54000
+Semen|Semen Tiga Roda 50 kg|Semen serbaguna|67000
+Semen|Semen Tiga Roda Putih 5 kg|Semen putih untuk nat|24000
+Semen|Semen Tiga Roda Instan 25 kg|Perekat bata ringan|82000
+Semen|Semen Tiga Roda Acian 20 kg|Acian dinding halus|59000
+Semen|Semen Padang 40 kg|Semen serbaguna|51000
+Semen|Semen Padang 50 kg|Semen serbaguna|63000
+Semen|Semen Padang Putih 5 kg|Semen putih untuk nat|23000
+Semen|Semen Padang Instan 25 kg|Perekat bata ringan|77000
+Semen|Semen Padang Acian 20 kg|Acian dinding halus|55000
+Semen|Semen Holcim 40 kg|Semen serbaguna|53000
+Semen|Semen Holcim 50 kg|Semen serbaguna|65000
+Semen|Semen Holcim Putih 5 kg|Semen putih untuk nat|23500
+Semen|Semen Holcim Instan 25 kg|Perekat bata ringan|80000
+Semen|Semen Holcim Acian 20 kg|Acian dinding halus|57000
+Semen|Semen Conch 40 kg|Semen ekonomis|47000
+Semen|Semen Conch 50 kg|Semen ekonomis|58000
+Semen|Semen Conch Putih 5 kg|Semen putih untuk nat|20000
+Semen|Semen Conch Instan 25 kg|Perekat bata ringan|72000
+Semen|Semen Conch Acian 20 kg|Acian dinding halus|51000
+Semen|Semen Merah Putih 40 kg|Semen serbaguna|49000
+Semen|Semen Merah Putih 50 kg|Semen serbaguna|61000
+Semen|Semen Merah Putih Putih 5 kg|Semen putih untuk nat|21000
+Semen|Semen Merah Putih Instan 25 kg|Perekat bata ringan|75000
+Semen|Semen Merah Putih Acian 20 kg|Acian dinding halus|53000
+Semen|Mortar MU Perekat 40 kg|Perekat bata ringan|95000
+Semen|Mortar MU Plester 40 kg|Plesteran dinding|72000
+Semen|Mortar MU Acian 40 kg|Acian dinding halus|105000
+Semen|Mortar MU Keramik 25 kg|Perekat keramik lantai|88000
+Cat|Cat Dulux Putih 1 kg|Cat tembok interior|55000
+Cat|Cat Dulux Krem 5 kg|Cat tembok interior|225000
+Cat|Cat Dulux Biru 5 kg|Cat tembok interior|230000
+Cat|Cat Dulux Abu 20 kg|Cat tembok interior|820000
+Cat|Cat Dulux Hijau 2.5 kg|Cat tembok interior|125000
+Cat|Cat Avian Putih 1 kg|Cat kayu dan besi|68000
+Cat|Cat Avian Krem 5 kg|Cat kayu dan besi|295000
+Cat|Cat Avian Biru 5 kg|Cat kayu dan besi|298000
+Cat|Cat Avian Abu 20 kg|Cat kayu dan besi|880000
+Cat|Cat Avian Hijau 2.5 kg|Cat kayu dan besi|155000
+Cat|Cat Nippon Putih 1 kg|Cat tembok tahan lama|48000
+Cat|Cat Nippon Krem 5 kg|Cat tembok tahan lama|185000
+Cat|Cat Nippon Biru 5 kg|Cat tembok tahan lama|188000
+Cat|Cat Nippon Abu 20 kg|Cat tembok tahan lama|650000
+Cat|Cat Nippon Hijau 2.5 kg|Cat tembok tahan lama|102000
+Cat|Cat Mowilex Putih 1 kg|Cat berbasis air|72000
+Cat|Cat Mowilex Krem 5 kg|Cat berbasis air|260000
+Cat|Cat Mowilex Biru 5 kg|Cat berbasis air|265000
+Cat|Cat Mowilex Abu 20 kg|Cat berbasis air|920000
+Cat|Cat Mowilex Hijau 2.5 kg|Cat berbasis air|140000
+Cat|Cat Jotun Putih 1 kg|Cat eksterior|80000
+Cat|Cat Jotun Krem 5 kg|Cat eksterior|310000
+Cat|Cat Jotun Biru 5 kg|Cat eksterior|315000
+Cat|Cat Jotun Abu 20 kg|Cat eksterior|1100000
+Cat|Cat Jotun Hijau 2.5 kg|Cat eksterior|170000
+Cat|Aquaproof Putih 1 kg|Cat pelapis anti bocor|62000
+Cat|Aquaproof Krem 5 kg|Cat pelapis anti bocor|270000
+Cat|Aquaproof Biru 5 kg|Cat pelapis anti bocor|272000
+Cat|Aquaproof Abu 20 kg|Cat pelapis anti bocor|950000
+Cat|Aquaproof Hijau 2.5 kg|Cat pelapis anti bocor|145000
+Cat|No Drop Putih 1 kg|Cat anti bocor|60000
+Cat|No Drop Krem 5 kg|Cat anti bocor|255000
+Cat|No Drop Biru 5 kg|Cat anti bocor|258000
+Cat|No drop Abu 90 Kg|Cat no drop|10000000
+Keramik|Keramik Roman 20x20|Keramik per dus|72000
+Keramik|Keramik Roman 25x40|Keramik dinding per dus|85000
+Keramik|Keramik Roman 40x40|Keramik lantai per dus|92000
+Keramik|Keramik Roman 50x50|Keramik lantai per dus|105000
+Keramik|Keramik Roman 60x60|Keramik lantai per dus|165000
+Keramik|Keramik Mulia 20x20|Keramik per dus|58000
+Keramik|Keramik Mulia 25x40|Keramik dinding per dus|68000
+Keramik|Keramik Mulia 40x40|Keramik lantai per dus|70000
+Keramik|Keramik Mulia 50x50|Keramik lantai per dus|82000
+Keramik|Keramik Mulia 70x70|Keramik mahal hanya untuk orang kaya, orang miskin pulang aja|13000000
+Keramik|Keramik Platinum 20x20|Keramik per dus|55000
+Keramik|Keramik Platinum 25x40|Keramik dinding per dus|65000
+Keramik|Keramik Platinum 40x40|Keramik lantai per dus|67000
+Keramik|Keramik Platinum 50x50|Keramik lantai per dus|80000
+Keramik|Keramik Platinum 60x60|Keramik lantai per dus|125000
+Keramik|Keramik Asia Tile 20x20|Keramik per dus|54000
+Keramik|Keramik Asia Tile 25x40|Keramik dinding per dus|63000
+Keramik|Keramik Asia Tile 40x40|Keramik lantai per dus|66000
+Keramik|Keramik Asia Tile 50x50|Keramik lantai per dus|78000
+Keramik|Keramik Asia Tile 60x60|Keramik lantai per dus|120000
+Keramik|Granit Niro 40x40|Granit lantai per dus|140000
+Keramik|Granit Niro 50x50|Granit lantai per dus|175000
+Keramik|Granit Niro 60x60|Granit lantai per dus|230000
+Keramik|Granit Niro 80x80|Granit lantai per dus|320000
+Keramik|Granit Garuda 40x40|Granit lantai per dus|120000
+Keramik|Granit Garuda 50x50|Granit lantai per dus|145000
+Keramik|Granit Garuda 60x60|Granit lantai per dus|185000
+Keramik|Granit Garuda 80x80|Granit lantai per dus|275000
+Keramik|Keramik Ikad 20x20|Keramik per dus|60000
+Keramik|Keramik Ikad 25x40|Keramik dinding per dus|71000
+Keramik|Keramik Ikad 40x40|Keramik lantai per dus|74000
+Keramik|Keramik Ikad 50x50|Keramik lantai per dus|86000
+Keramik|Keramik Ikad 60x60|Keramik lantai per dus|135000
+Sanitasi|Kloset Toto Jongkok|Kloset keramik|285000
+Sanitasi|Kloset Toto Duduk|Kloset keramik|1850000
+Sanitasi|Kloset INA Jongkok|Kloset keramik|175000
+Sanitasi|Kloset INA Duduk|Kloset keramik|1250000
+Sanitasi|Wastafel Toto Kecil|Wastafel dinding|380000
+Sanitasi|Wastafel Toto Besar|Wastafel dinding|720000
+Sanitasi|Wastafel INA Kecil|Wastafel dinding|230000
+Sanitasi|Wastafel INA Besar|Wastafel dinding|450000
+Sanitasi|Kran Onda Dinding|Kran air|45000
+Sanitasi|Kran Onda Wastafel|Kran air|95000
+Sanitasi|Kran Onda Angsa|Kran dapur|110000
+Sanitasi|Kran San-Ei Dinding|Kran air|85000
+Sanitasi|Kran San-Ei Wastafel|Kran air|165000
+Sanitasi|Shower Wasser Tangan|Shower mandi|135000
+Sanitasi|Shower Wasser Tiang|Shower mandi|550000
+Sanitasi|Jet Shower Toto|Semprotan kloset|320000
+Sanitasi|Jet Shower Onda|Semprotan kloset|75000
+Sanitasi|Floor Drain San-Ei|Saringan air lantai|90000
+Sanitasi|Floor Drain Onda|Saringan air lantai|40000
+Sanitasi|Pipa Rucika 1/2 inch|Pipa PVC 4 meter|28000
+Sanitasi|Pipa Rucika 3/4 inch|Pipa PVC 4 meter|36000
+Sanitasi|Pipa Rucika 1 inch|Pipa PVC 4 meter|48000
+Sanitasi|Pipa Rucika 2 inch|Pipa PVC 4 meter|75000
+Sanitasi|Pipa Rucika 3 inch|Pipa PVC 4 meter|125000
+Sanitasi|Pipa Rucika 4 inch|Pipa PVC 4 meter|185000
+Sanitasi|Bak Mandi Fiber 80 L|Bak air fiber|190000
+Sanitasi|Bak Mandi Fiber 150 L|Bak air fiber|290000
+Sanitasi|Tandon Penguin 300 L|Penampung air|650000
+Sanitasi|Tandon Penguin 500 L|Penampung air|950000
+Sanitasi|Tandon Penguin 1000 L|Penampung air|1600000
+Sanitasi|Kitchen Sink 1 Lubang|Bak cuci piring|275000
+Sanitasi|Kitchen Sink 2 Lubang|Bak cuci piring|520000
+Sanitasi|Seal Tape Onda|Perapat sambungan pipa|5000
+Elektronik|Lampu Philips 5 W|Lampu LED|22000
+Elektronik|Lampu Philips 9 W|Lampu LED|32000
+Elektronik|Lampu Philips 12 W|Lampu LED|42000
+Elektronik|Lampu Philips 18 W|Lampu LED|60000
+Elektronik|Lampu Hannochs 5 W|Lampu LED|15000
+Elektronik|Lampu Hannochs 9 W|Lampu LED|21000
+Elektronik|Lampu Hannochs 12 W|Lampu LED|28000
+Elektronik|Saklar Broco Tunggal|Saklar dinding|18000
+Elektronik|Saklar Broco Ganda|Saklar dinding|25000
+Elektronik|Saklar Panasonic Tunggal|Saklar dinding|22000
+Elektronik|Saklar Panasonic Ganda|Saklar dinding|31000
+Elektronik|Stop Kontak Broco 1 Lubang|Stop kontak dinding|19000
+Elektronik|Stop Kontak Broco 4 Lubang|Stop kontak tambahan|48000
+Elektronik|Stop Kontak Panasonic 1 Lubang|Stop kontak dinding|24000
+Elektronik|Kabel Eterna 2x1.5 10 m|Kabel listrik|95000
+Elektronik|Kabel Eterna 2x1.5 50 m|Kabel listrik|420000
+Elektronik|Kabel Eterna 2x2.5 10 m|Kabel listrik|145000
+Elektronik|Kabel Eterna 2x2.5 50 m|Kabel listrik|650000
+Elektronik|Kipas Maspion Dinding|Kipas angin|210000
+Elektronik|Kipas Maspion Berdiri|Kipas angin|265000
+Elektronik|Kipas Maspion Plafon|Kipas angin|380000
+Elektronik|Exhaust Maspion 8 inch|Kipas penghisap udara|180000
+Elektronik|Exhaust Maspion 10 inch|Kipas penghisap udara|220000
+Elektronik|Pompa Air Shimizu 125 W|Pompa sumur dangkal|475000
+Elektronik|Pompa Air Shimizu 200 W|Pompa sumur dangkal|720000
+Elektronik|Pompa Air Sanyo 125 W|Pompa sumur dangkal|510000
+Elektronik|MCB Schneider 2 A|Pemutus arus|65000
+Elektronik|MCB Schneider 4 A|Pemutus arus|65000
+Elektronik|MCB Schneider 6 A|Pemutus arus|68000
+Elektronik|MCB Schneider 10 A|Pemutus arus|68000
+Elektronik|MCB Schneider 16 A|Pemutus arus|70000
+Elektronik|Fitting Lampu Broco|Dudukan lampu|9000
+Elektronik|Isolasi Listrik Nitto|Pembungkus kabel|8000
