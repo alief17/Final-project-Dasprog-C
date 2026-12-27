@@ -1,8 +1,8 @@
 # Inventory Toko Bangunan
 
-Aplikasi konsol berbahasa C untuk mengelola inventory toko bangunan. Data disimpan dalam file teks.
+Aplikasi berbahasa C untuk mengelola inventory toko bangunan. Data disimpan dalam file teks.
 
-Final Project Kelas C.
+Final Project DASPROG C.
 
 ## Fitur
 
@@ -48,6 +48,6 @@ Karakter `|` adalah pemisah, jadi jangan dipakai di nama atau deskripsi.
 
 ## Pembuat
 
-- Nama:
-- NIM:
-- Kelas: C
+- Nama: Ghayzan Alief Ilzam Karami
+- NRP: 5025261132
+- Kelas: DASPROG C
